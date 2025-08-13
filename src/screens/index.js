@@ -5,6 +5,7 @@ import SearchTripScreen from './SearchTrip';
 import StartARideScreen from './StartARide';
 import RidesScreen from './Rides';
 import DriverDetailsScreen from './DriverDetails';
+import AboutScreen from './About';
 
 export {
   SignInScreen,
@@ -14,4 +15,5 @@ export {
   StartARideScreen,
   RidesScreen,
   DriverDetailsScreen,
+  AboutScreen,
 };

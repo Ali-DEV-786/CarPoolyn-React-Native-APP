@@ -6,6 +6,7 @@ export const NAVIGATION_SCREENS_TITLES = {
   startARide: 'Start Ride',
   ridesList: 'List of Rides',
   driverDetails: 'Driver details',
+  about: 'About',
 };
 
 export const NAVIGATION_SCREEN_NAMES = {
@@ -16,6 +17,7 @@ export const NAVIGATION_SCREEN_NAMES = {
   startARide: 'StartARide',
   ridesList: 'Rides',
   driverDetails: 'DriverDetails',
+  about: 'About',
 };
 
 export const COLORS = {

@@ -15,6 +15,7 @@ import {
   StartARideScreen,
   RidesScreen,
   DriverDetailsScreen,
+  AboutScreen,
 } from '../screens';
 import {isNull} from 'lodash';
 
@@ -93,6 +94,14 @@ export default function App() {
               component={DriverDetailsScreen}
               options={navigationOptions(
                 NAVIGATION_SCREENS_TITLES.driverDetails,
+                true,
+              )}
+            />
+            <Stack.Screen
+              name={NAVIGATION_SCREEN_NAMES.about}
+              component={AboutScreen}
+              options={navigationOptions(
+                NAVIGATION_SCREENS_TITLES.about,
                 true,
               )}
             />
