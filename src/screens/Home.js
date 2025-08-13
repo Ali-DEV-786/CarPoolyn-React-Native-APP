@@ -263,6 +263,14 @@ export default function Home({navigation}) {
                     </Text>
                   </TouchableOpacity>
                 )}
+                <TouchableOpacity
+                  onPress={() =>
+                    navigation.navigate(NAVIGATION_SCREEN_NAMES.about)
+                  }
+                  activeOpacity={styles.buttonOpacity}
+                  style={styles.becomeDriver}>
+                  <Text style={styles.triggerButtonText}>About</Text>
+                </TouchableOpacity>
               </>
             ) : (
               <>
